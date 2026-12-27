@@ -23,7 +23,7 @@
 <br>
 
 
-**Memories** is a powerful plugin for Obsidian that transforms your media files into beautiful interactive galleries right inside your notes. View images, videos, and audio with support for fullscreen mode, slideshows, and advanced navigation features.
+**Memories** is a powerful plugin for Obsidian that transforms your media files into beautiful interactive galleries right inside your notes. View images, videos, audio, PDFs, Markdown notes and YouTube videos with support for fullscreen mode, slideshows, and advanced navigation features.
 
 
 ## ✨ Features
@@ -37,7 +37,8 @@
 
 ### 🔍 Advanced Lightbox
 - **Image zoom** — zoom with panning support
-- **Multimedia support** — images, videos, and audio files
+- **Multimedia support** — images, videos, audio files, PDF documents, Markdown notes, and YouTube videos
+- **Auto-refresh** — gallery updates automatically when files are moved, added, or deleted in the vault
 - **Interactive thumbnails** — quick navigation through the collection
 - **Keyboard shortcuts** — full keyboard control
 
@@ -123,6 +124,16 @@ paths: Photos/Vacation, Photos/Family, Media/Videos
 paths: ./
 ```
 
+### 🔗 External Videos (YouTube)
+Add YouTube links (or direct video URLs) to the gallery with the `youtube:` / `urls:` option, or put a link on its own line:
+```yaml
+youtube: https://youtu.be/dQw4w9WgXcQ, https://www.youtube.com/watch?v=abcDEF12345
+```
+Bare links are supported as well:
+```yaml
+https://www.youtube.com/shorts/abcDEF12345
+```
+
 ### 🔄 Sorting
 ```yaml
 sort: date-desc
@@ -189,6 +200,14 @@ size: 200
 ### 🎵 Audio
 - **Popular:** MP3, WAV, FLAC, OGG, AAC, M4A
 - **Specialized:** WMA, Opus, AIFF, AU
+
+### 📕 Documents
+- **PDF:** PDF
+- **Notes:** Markdown (MD, MARKDOWN)
+
+### ▶️ External
+- **YouTube:** youtu.be, youtube.com/watch, youtube.com/shorts, youtube.com/embed, youtube.com/live
+- **Direct video URLs:** links ending with a supported video extension (e.g. `.mp4`, `.webm`)
 
 ## ⚡ Performance
 
